@@ -1,0 +1,8 @@
+ID      TYPE     ALIAS                NODE  STORAGE_POOL  REACHABILITY  LAST_CONTACT  CONSISTENCY  SYNC_STATE  CAP_POOL  SPACE   SPACE_USED       SPACE_FREE  INODES  INODES_USED     INODES_FREE  
+m:32    meta     target_meta_32       m:32  (n/a)         Online        26s ago       Good         Healthy     Normal    1.8TiB  77.9GiB (4.15%)  1.8TiB      125.0M  557.0k (0.45%)  124.4M       
+s:5601  storage  target_storage_5601  s:56  s:1           Online        26s ago       Good         Healthy     Normal    1.8TiB  40.2GiB (2.14%)  1.8TiB      125.0M  256.9k (0.21%)  124.7M       
+s:5701  storage  target_storage_5701  s:57  s:1           Online        26s ago       Good         Healthy     Normal    1.8TiB  52.5GiB (2.80%)  1.8TiB      125.0M  268.5k (0.21%)  124.7M       
+
+WARNING: this system does not have a valid license installed.
+To avoid disruptions, run 'beegfs license' and follow the required steps.
+Reason: Error getting license data: no license loaded. Please load a license certificate first

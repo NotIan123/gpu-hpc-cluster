@@ -1,0 +1,8 @@
+ID   TYPE    ALIAS                           
+c:1  client  c15549-69F1788B-datascience-32  
+c:3  client  c219B-69F18B77-datascience-56   
+c:5  client  cAE0-6A02E3CD-datascience-57    
+
+WARNING: this system does not have a valid license installed.
+To avoid disruptions, run 'beegfs license' and follow the required steps.
+Reason: Error getting license data: no license loaded. Please load a license certificate first

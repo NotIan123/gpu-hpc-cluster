@@ -1,0 +1,5 @@
+Fri Jun 05 17:41:10 2026
+NODELIST   NODES PARTITION       STATE CPUS    S:C:T MEMORY TMP_DISK WEIGHT AVAIL_FE REASON              
+master         1  compute*        idle 32     32:1:1 120000        0      1   (null) none                
+worker1        1  compute*        idle 32     32:1:1 120000        0      1   (null) none                
+worker2        1  compute*        idle 24     24:1:1 120000        0      1   (null) none                

@@ -1,0 +1,33 @@
+# secrets / env
+.env
+*.env
+!*.env.example
+secrets/
+*.key
+id_ed25519*
+munge.key
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# node / build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# data / models / vector store
+chatbot/vector_store/
+vector_store/
+*.db
+*.sqlite3
+job_history.json
+*.pt
+*.sif
+*.tar
+*.tar.gz
+
+# os
+.DS_Store

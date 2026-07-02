@@ -1,0 +1,6 @@
+PATH                                      ENTRY_ID       TYPE  META_NODE  META_MIRROR   STORAGE_POOL  STRIPE_PATTERN  STORAGE_TARGETS  STORAGE_MIRRORS  REMOTE_TARGETS  ACCESS    STATE      
+/datasets/CIFAR10/cifar-10-python.tar.gz  1-69F973FB-20  file  m:32       (unmirrored)  (file)        RAID0 (4x512K)  s:5701,s:5601    (unmirrored)     (none)          Unlocked  Available  
+
+WARNING: this system does not have a valid license installed.
+To avoid disruptions, run 'beegfs license' and follow the required steps.
+Reason: Error getting license data: no license loaded. Please load a license certificate first

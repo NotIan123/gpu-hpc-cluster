@@ -1,0 +1,15 @@
+===== Slurm-dispatched GPU visibility across 3 physical hosts =====
+Date: Sat Jun  6 01:53:14 AM +08 2026
+
+----- host=master -----
+datascience-32
+GPU 0: NVIDIA RTX A5000 (UUID: GPU-694bf10e-ddbd-208e-9276-8e6ae5de9f88)
+
+----- host=worker1 -----
+worker1
+GPU 0: NVIDIA RTX A5000 (UUID: GPU-96dbd7ed-36cb-a402-4d20-0ad0259d9628)
+
+----- host=worker2 -----
+worker2
+GPU 0: NVIDIA RTX A5000 (UUID: GPU-e08fb41c-85ce-1e15-f68d-ccce7c1ddaf3)
+

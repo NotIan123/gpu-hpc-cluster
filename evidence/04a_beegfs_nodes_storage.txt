@@ -1,0 +1,7 @@
+ID    TYPE     ALIAS            
+s:56  storage  node_storage_56  
+s:57  storage  node_storage_57  
+
+WARNING: this system does not have a valid license installed.
+To avoid disruptions, run 'beegfs license' and follow the required steps.
+Reason: Error getting license data: no license loaded. Please load a license certificate first

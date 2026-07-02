@@ -1,0 +1,50 @@
+JobID                     JobName  Partition AllocNodes  AllocCPUS     ReqMem    Elapsed     MaxRSS      State 
+------------ -------------------- ---------- ---------- ---------- ---------- ---------- ---------- ---------- 
+179                          wrap      debug          1          1         2G   00:00:00             COMPLETED 
+180                          wrap      debug          1          1         2G   00:00:05             COMPLETED 
+180.batch                   batch                     1          1              00:00:05             COMPLETED 
+181                          bash      debug          1          1    120000M   00:00:00             COMPLETED 
+182                       python3      debug          1          1    120000M   00:01:04   4259988K  COMPLETED 
+183                       python3      debug          3          3    360000M   00:01:04   5019704K  COMPLETED 
+184                          wrap      debug          1          1        10G   00:00:31             COMPLETED 
+184.batch                   batch                     1          1              00:00:31   6300152K  COMPLETED 
+185                          wrap      debug          1          1         8G   00:01:00             COMPLETED 
+185.batch                   batch                     1          1              00:01:00      3192K  COMPLETED 
+186                          wrap      debug          1          1        50G   00:00:30             COMPLETED 
+186.batch                   batch                     1          1              00:00:30      3164K  COMPLETED 
+187                          wrap      debug          1          1         4G   00:00:13             COMPLETED 
+187.batch                   batch                     1          1              00:00:13    600520K  COMPLETED 
+188                       python3      debug          3          3    360000M   00:00:13    382168K  COMPLETED 
+189                          wrap      debug          3          3        12G   00:00:13             COMPLETED 
+189.batch                   batch                     1          1              00:00:13      9568K  COMPLETED 
+189.0                     python3                     3          3              00:00:13    498600K  COMPLETED 
+190                          bash      debug          1          1    120000M   00:00:11    972904K  COMPLETED 
+191                          bash      debug          3          3    360000M   00:00:16    985188K  COMPLETED 
+192                          bash      debug          1          1    120000M   00:00:10    981640K  COMPLETED 
+193                          bash    compute          1          8    120000M   00:00:00             COMPLETED 
+194                          bash    compute          3          3    360000M   00:00:15    364676K  COMPLETED 
+195                       python3    compute          3          3    360000M   00:00:51   1975936K  COMPLETED 
+196                       python3    compute          3          3    360000M   00:00:52   1973424K  COMPLETED 
+197                       python3    compute          3          3    360000M   00:01:47   5013176K  COMPLETED 
+198                          bash    compute          1          2    120000M   00:00:28    484416K  COMPLETED 
+199                          bash    compute          1          2    120000M   00:00:28    483596K  COMPLETED 
+200               accounting_test    compute          1          1    120000M   00:00:00            CANCELLED+ 
+201              ml_training_demo    compute          1          1    120000M   00:30:00             COMPLETED 
+201.batch                   batch                     1          1              00:30:00             COMPLETED 
+202              ml_training_demo    compute          1          1    120000M   00:01:58            CANCELLED+ 
+202.batch                   batch                     1          1              00:01:58             CANCELLED 
+203              ml_training_demo    compute          1          1    120000M   00:00:39            CANCELLED+ 
+203.batch                   batch                     1          1              00:00:39             CANCELLED 
+204              ml_training_demo    compute          1          1    120000M   00:01:06            CANCELLED+ 
+204.batch                   batch                     1          1              00:01:06             CANCELLED 
+205              ml_training_demo    compute          1          1    120000M   00:03:13            CANCELLED+ 
+205.batch                   batch                     1          1              00:03:13             CANCELLED 
+206              ml_training_demo    compute          1          1    120000M   00:01:10            CANCELLED+ 
+206.batch                   batch                     1          1              00:01:10             CANCELLED 
+207              ml_training_demo    compute          1          1    120000M   00:00:31            CANCELLED+ 
+207.batch                   batch                     1          1              00:00:31             CANCELLED 
+208              ml_training_demo    compute          1          1    120000M   00:02:02            CANCELLED+ 
+208.batch                   batch                     1          1              00:02:02             CANCELLED 
+209              ml_training_demo    compute          1          1    120000M   00:05:05            CANCELLED+ 
+209.batch                   batch                     1          1              00:05:05             CANCELLED 
+210              ml_training_demo    compute          1          1    120000M   00:02:20            CANCELLED+ 

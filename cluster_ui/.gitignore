@@ -1,0 +1,13 @@
+backend/chatbot/chat_history.db
+backend/chatbot/vector_store
+backend/job_history.json
+backend/venv/
+*.dbbackend/job_history.json
+dist/
+.DS_Store
+.env
+node_modules/
+*.pyc
+__pycache__/
+*.db
+

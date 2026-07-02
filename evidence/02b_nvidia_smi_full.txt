@@ -1,0 +1,27 @@
+Sat Jun  6 01:41:38 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.95.05              Driver Version: 580.95.05      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA RTX A5000               Off |   00000000:01:00.0  On |                  Off |
+| 30%   39C    P8             24W /  230W |    1958MiB /  24564MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A          898826      G   /usr/lib/xorg/Xorg                      384MiB |
+|    0   N/A  N/A          899025      G   ...bin/snapd-desktop-integration          7MiB |
+|    0   N/A  N/A          899177      G   /usr/bin/gnome-shell                    354MiB |
+|    0   N/A  N/A          899725      G   ...exec/xdg-desktop-portal-gnome        206MiB |
+|    0   N/A  N/A         1004657      G   /usr/share/code/code                    249MiB |
+|    0   N/A  N/A         2292887      C   ...r_UI/backend/venv/bin/python3        408MiB |
+|    0   N/A  N/A         2444613      G   .../8364/usr/lib/firefox/firefox        179MiB |
+|    0   N/A  N/A         3184077      G   /usr/bin/nautilus                        70MiB |
++-----------------------------------------------------------------------------------------+

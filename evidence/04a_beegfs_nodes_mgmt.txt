@@ -1,0 +1,6 @@
+ID    TYPE        ALIAS       
+mg:1  management  management  
+
+WARNING: this system does not have a valid license installed.
+To avoid disruptions, run 'beegfs license' and follow the required steps.
+Reason: Error getting license data: no license loaded. Please load a license certificate first

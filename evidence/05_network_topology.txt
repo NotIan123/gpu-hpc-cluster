@@ -1,0 +1,11 @@
+=== datascience-32 ===
+    inet 118.139.133.91/22 brd 118.139.135.255 scope global dynamic noprefixroute enp0s31f6
+       valid_lft 6289sec preferred_lft 6289sec
+
+=== datascience-56 ===
+    inet 118.139.133.14/22 brd 118.139.135.255 scope global dynamic noprefixroute enp0s31f6
+       valid_lft 12206sec preferred_lft 12206sec
+
+=== datascience-57 ===
+    inet 118.139.133.15/22 brd 118.139.135.255 scope global dynamic noprefixroute enp0s31f6
+       valid_lft 15016sec preferred_lft 15016sec
